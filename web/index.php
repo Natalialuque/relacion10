@@ -4,16 +4,6 @@ require_once(dirname(__FILE__) . "/aplicacion/config/acceso_bd.php");
 
 
 
-// $bd = new ACLBD($servidor,$usuario,$contrasenias,$basedatos);
-// var_dump($acl->dameRoles());
-// var_dump(get_class($acl));
-
-// var_dump($acl->esValido("alumno", "alumno123"));   // true
-// var_dump($acl->esValido("alumno", "mal"));         // false
-
-// $cod = $acl->getCodUsuario("profesor");
-// var_dump($acl->getPermisos($cod));    
-
 //dibuja la plantilla de la vista
 inicioCabecera("APLICACION PRIMER TRIMESTRE");
 cabecera();

@@ -26,8 +26,6 @@ spl_autoload_register(function ($clase){
         throw new Exception("La clase $clase no se ha encontrado.");
     }
 });
-// La clase tiene que existir ANTES de abrir la sesión
-require_once(RUTABASE."/aplicacion/clases/RegistroTexto.php");
 
 //Para las sesiones 
 session_start();
@@ -44,23 +42,7 @@ mysqli_report(MYSQLI_REPORT_ERROR);
 
 //creo todos los objetos que necesita mi aplicación
 
-/**
- * Dos constantes para los los colores del texto y los colores del fondo
- */
-const COLORESTEXTO = [
-    "Negro" => "black",
-    "Azul" => "blue",
-    "Blanco" => "white",
-    "Rojo" => "red"
-];
 
-const COLORESFONDO = [
-    "Blanco" => "white",
-    "Rojo" => "red",
-    "Verde" => "green",
-    "Amarillo" => "yellow",
-    "Gris" => "gray"
-];
 
 
 //Crea una instancia de cada una de nuestras clases 
